@@ -476,4 +476,18 @@ const blogPostingSchema = {
 
   addCopyButtons();
   document.addEventListener("astro:after-swap", addCopyButtons);
+
+  // Load X (Twitter) widgets only when the post embeds a tweet
+  function loadTweetEmbeds() {
+    if (!document.querySelector(".blog-content .twitter-tweet")) return;
+    const twttr = (window as any).twttr;
+    if (twttr?.widgets) return twttr.widgets.load();
+    const script = document.createElement("script");
+    script.src = "https://platform.twitter.com/widgets.js";
+    script.async = true;
+    document.body.appendChild(script);
+  }
+
+  loadTweetEmbeds();
+  document.addEventListener("astro:after-swap", loadTweetEmbeds);
 </script>
