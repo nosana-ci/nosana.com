@@ -1,7 +1,6 @@
 ---
 import { getEntry } from "astro:content";
 import Badge from "../ui/badge.astro";
-import StakingCalculator from "./stakingCalculator.astro";
 
 const entry = await getEntry("nosanaToken", "index");
 
@@ -27,5 +26,4 @@ const { stakingCalculator } = entry.data;
       >Go to Staking Dashboard
     </a>
   </div>
-  <StakingCalculator />
 </section>
