@@ -18,14 +18,14 @@ heroSection:
 nosToken:
   badge: "$NOS Token"
   title: "How $NOS powers the Nosana network"
-  description: "$NOS is an SPL token on Solana that secures the Nosana network through staking. Participants lock tokens as collateral and earn rewards for helping maintain the network’s integrity and reliability."
+  description: "$NOS is an SPL token on Solana that secures the Nosana network through staking. Participants lock tokens as collateral to help maintain the network’s integrity and reliability."
   features:
     - image: "./assets/security.svg"
       tab:
         icon: "./assets/securityIcon.svg"
         text: "Security"
       title: "Secured by Proof of Stake"
-      description: "$NOS is an SPL token on Solana that secures the Nosana network through staking. Participants lock tokens as collateral and earn rewards for helping maintain the network’s integrity and reliability."
+      description: "$NOS is an SPL token on Solana that secures the Nosana network through staking. Participants lock tokens as collateral to help maintain the network’s integrity and reliability."
 
     - image: "./assets/governance.svg"
       tab:
@@ -42,7 +42,7 @@ nosToken:
         icon: "./assets/valueAndincentivesIcon.svg"
         text: "Value and Incentives"
       title: "Powering Value and Incentives"
-      description: "$NOS is a digital asset that enables the storage and exchange of value within the Nosana ecosystem. It provides utility across the network, including node reward payments, staking emissions, and incentive programs."
+      description: "$NOS is a digital asset that enables the storage and exchange of value within the Nosana ecosystem. It provides utility across the network, including node reward payments and incentive programs."
 
 community:
   badge: "Community"
@@ -75,9 +75,9 @@ community:
       icon: "./assets/metrics/fdmc.svg"
 
 stakingCalculator:
-  badge: "Staking Calculator"
+  badge: "Staking"
   title: "Staking on Nosana"
-  description: "By staking $NOS tokens, you not only contribute to the security and stability of the network but also earn rewards for your participation"
+  description: "Passive staking rewards ended on 28 November 2026, following the community vote on NNP-001. If you still have $NOS staked, you can start unstaking through the Staking Dashboard."
   link: "Go to Staking Dashboard "
 
 guideSection:
